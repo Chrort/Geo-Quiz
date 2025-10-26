@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="index/style.css">
+    <link rel="shortcut icon" href="/img/globe.png" type="image/x-icon">
+    <title>GeoQuiz</title>
+</head>
+
+<body>
+    <main>
+        <div>
+            <div class="slider-container">
+                <input type="range" min="0" max="2" step="1" id="mode" value="1" class="slider" ondragleave="drag();">
+                <div id="mode-text" class="slider-text">Medium</div>
+            </div>
+
+            <div id="main-container">
+                <div id="leaderbordi" onclick="leaderbord()">+</div>
+                <div id="leaderbord">
+                    <h2>Easy = 1 point</h2><br>
+                    <h2>Medium = 2 points</h2><br>
+                    <h2>Hard = 4 points</h2>
+                    <!--<table>
+                        <tr id="tr0">
+                            <td id="td00">Position / Name</td>
+                            <td id="td01">Points</td>
+                        </tr>
+                        <tr id="tr1">
+                            <td id="td10">1. empty</td>
+                            <td id="td11">empty</td>
+                        </tr>
+                        <tr id="tr2">
+                            <td id="td20">2. empty</td>
+                            <td id="td21">empty</td>
+                        </tr>
+                        <tr id="tr3">
+                            <td id="td30">3. empty</td>
+                            <td id="td31">empty</td>
+                        </tr>
+                        <tr id="tr4">
+                            <td id="td40">4. empty</td>
+                            <td id="td41">empty</td>
+                        </tr>
+                        <tr id="tr5">
+                            <td id="td50">5. empty</td>
+                            <td id="td51">empty</td>
+                        </tr>
+                    </table>-->
+                </div>
+                <div id="textBox"><b>GeoQuiz</b></div>
+                <div class="select" onclick="gameStart()">Play</div>
+            </div>
+            <div class="slider-container">
+                <div id="rounds-text" class="slider-text"></div>
+                <input type="range" min="5" max="20" step="1" id="rounds" value="10" class="slider">
+            </div>
+        </div>
+        </div>
+    </main>
+</body>
+<script src="index/index.js"></script>
+
+</html>

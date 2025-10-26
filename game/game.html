@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="game.css">
+    <link rel="shortcut icon" href="../img/globe.png" type="image/x-icon">
+    <title>GeoQuiz</title>
+</head>
+
+<body>
+    <main>
+        <div id="land">land</div>
+        <div id="answers">
+            <div id="div0" class="divs" onclick="game.check(0)">answer 1</div>
+            <div id="div1" class="divs" onclick="game.check(1)">answer 2</div>
+            <div id="div2" class="divs" onclick="game.check(2)">answer 3</div>
+            <div id="div3" class="divs" onclick="game.check(3)">answer 4</div>
+        </div>
+        <div id="count"> 0 / x</div>
+        <div id="next" onclick="game.next();">Next Question</div>
+    </main>
+</body>
+<script src="game.js"></script>
+
+</html>
